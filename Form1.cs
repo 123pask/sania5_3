@@ -65,25 +65,26 @@ public class Form1 : Form
             g.FillEllipse(Brushes.Yellow, cx - 25, cy - 25, 50, 50);
 
         // Планети
-        DrawPlanet(g, 60, 0.047, 6, Color.Gray, mercuryImg);
-        DrawPlanet(g, 90, 0.035, 8, Color.Orange, venusImg);
-        DrawPlanet(g, 120, 0.029, 8, Color.DodgerBlue, earthImg);
-        DrawPlanet(g, 160, 0.024, 6, Color.Red, marsImg);
-        DrawPlanet(g, 210, 0.013, 18, Color.SandyBrown, jupiterImg);
-        DrawPlanet(g, 260, 0.009, 15, Color.Goldenrod, saturnImg);
-        DrawPlanet(g, 310, 0.006, 13, Color.LightBlue, uranusImg);
-        DrawPlanet(g, 355, 0.004, 12, Color.Blue, neptuneImg);
+        // Планети (+ = за годинниковою, - = проти годинникової)
+        DrawPlanet(g, 60, 0.047, 6, Color.Gray, mercuryImg, +1); // Меркурій — звичайно
+        DrawPlanet(g, 90, 0.035, 8, Color.Orange, venusImg, -1); // Венера — назад
+        DrawPlanet(g, 120, 0.029, 8, Color.DodgerBlue, earthImg, +1); // Земля — звичайно
+        DrawPlanet(g, 160, 0.024, 6, Color.Red, marsImg, -1); // Марс — назад
+        DrawPlanet(g, 210, 0.013, 18, Color.SandyBrown, jupiterImg, +1); // Юпітер — звичайно
+        DrawPlanet(g, 260, 0.009, 15, Color.Goldenrod, saturnImg, -1); // Сатурн — назад
+        DrawPlanet(g, 310, 0.006, 13, Color.LightBlue, uranusImg, +1); // Уран — звичайно
+        DrawPlanet(g, 355, 0.004, 12, Color.Blue, neptuneImg, -1); // Нептун — назад
     }
 
-    void DrawPlanet(Graphics g, int orbit, double speed, int size, Color color, Image img)
+    void DrawPlanet(Graphics g, int orbit, double speed, int size, Color color, Image img, int dir)
     {
         // Орбіта
         Pen orbitPen = new Pen(Color.FromArgb(40, 255, 255, 255), 1);
         g.DrawEllipse(orbitPen, cx - orbit, cy - orbit, orbit * 2, orbit * 2);
 
-        // Позиція
-        double a = angle * speed * 100;
-        int x = cx + (int)(orbit * Math.Cos(a));
+        // Позиція — dir робить напрямок (+1 або -1)
+        double a = angle * speed * 100 * dir;
+        int x = cx + (int)(orbit * Math.Cos(a)); 
         int y = cy + (int)(orbit * Math.Sin(a));
 
         // Картинка або кружечок
