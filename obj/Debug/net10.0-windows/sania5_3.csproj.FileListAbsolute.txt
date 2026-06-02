@@ -1,0 +1,17 @@
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.csproj.GenerateResource.cache
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.GeneratedMSBuildEditorConfig.editorconfig
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.AssemblyInfoInputs.cache
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.AssemblyInfo.cs
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.csproj.CoreCompileInputs.cache
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.sourcelink.json
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\bin\Debug\net10.0-windows\sania5_3.exe
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\bin\Debug\net10.0-windows\sania5_3.deps.json
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\bin\Debug\net10.0-windows\sania5_3.runtimeconfig.json
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\bin\Debug\net10.0-windows\sania5_3.dll
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\bin\Debug\net10.0-windows\sania5_3.pdb
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\Form1.resources
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.dll
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\refint\sania5_3.dll
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.pdb
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\sania5_3.genruntimeconfig.cache
+D:\IT-шка\UNI 1 KURS 2 SEM\labs\sania5_3\sania5_3\obj\Debug\net10.0-windows\ref\sania5_3.dll
